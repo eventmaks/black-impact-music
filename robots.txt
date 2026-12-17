@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /selection.html
+Sitemap: https://black-impact-music-live.maksimcerepovskij30.chatgpt.site/sitemap.xml
+Disallow: /code.html
+Disallow: /handoff.html
+Disallow: /PROJECT_HANDOFF.md
